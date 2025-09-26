@@ -1,0 +1,1076 @@
+{
+  "api_bmkg": {
+    "sumber": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) - https://data.bmkg.go.id/",
+    "deskripsi": "Data gempa bumi terkini yang tercatat oleh jaringan sensor BMKG di seluruh Indonesia.",
+    "data_gempa": [
+      {
+        "id_gempa": "BMKG-2025091801",
+        "tanggal": "2025-09-18",
+        "waktu_gmt": "03:45:10 UTC",
+        "magnitudo": 5.2,
+        "kedalaman_km": 15,
+        "koordinat": "8.80 LS 115.21 BT",
+        "wilayah": "112 km BaratDaya KUTA-SELATAN-BALI"
+      },
+      {
+        "id_gempa": "BMKG-2025091802",
+        "tanggal": "2025-09-18",
+        "waktu_gmt": "08:12:33 UTC",
+        "magnitudo": 6.1,
+        "kedalaman_km": 25,
+        "koordinat": "2.78 LU 96.01 BT",
+        "wilayah": "40 km BaratLaut KAB-SIMEULUE-ACEH"
+      },
+      {
+        "id_gempa": "BMKG-2025091803",
+        "tanggal": "2025-09-18",
+        "waktu_gmt": "14:20:05 UTC",
+        "magnitudo": 5.0,
+        "kedalaman_km": 10,
+        "koordinat": "0.59 LS 123.05 BT",
+        "wilayah": "71 km Tenggara BOLAANGUKI-BOLAANGMONGONDOWUTARA-SULUT"
+      },
+      {
+        "id_gempa": "BMKG-2025091701",
+        "tanggal": "2025-09-17",
+        "waktu_gmt": "22:01:49 UTC",
+        "magnitudo": 5.8,
+        "kedalaman_km": 64,
+        "koordinat": "7.25 LS 127.42 BT",
+        "wilayah": "151 km BaratLaut TUAL-MALUKU"
+      },
+      {
+        "id_gempa": "BMKG-2025091702",
+        "tanggal": "2025-09-17",
+        "waktu_gmt": "19:55:20 UTC",
+        "magnitudo": 4.9,
+        "kedalaman_km": 110,
+        "koordinat": "7.45 LS 105.90 BT",
+        "wilayah": "89 km BaratDaya BAYAH-BANTEN"
+      },
+      {
+        "id_gempa": "BMKG-2025091601",
+        "tanggal": "2025-09-16",
+        "waktu_gmt": "01:30:11 UTC",
+        "magnitudo": 6.3,
+        "kedalaman_km": 10,
+        "koordinat": "4.50 LS 130.11 BT",
+        "wilayah": "Laut Banda, 201 km Timur AMBON"
+      },
+      {
+        "id_gempa": "BMKG-2025091602",
+        "tanggal": "2025-09-16",
+        "waktu_gmt": "11:00:56 UTC",
+        "magnitudo": 5.1,
+        "kedalaman_km": 88,
+        "koordinat": "8.21 LS 122.98 BT",
+        "wilayah": "Laut Flores, 50 km Utara MAUMERE-SIKKA"
+      },
+      {
+        "id_gempa": "BMKG-2025091501",
+        "tanggal": "2025-09-15",
+        "waktu_gmt": "05:42:01 UTC",
+        "magnitudo": 5.5,
+        "kedalaman_km": 22,
+        "koordinat": "1.12 LU 126.39 BT",
+        "wilayah": "137 km Barat TOBELO-HALMAHERA UTARA"
+      },
+      {
+        "id_gempa": "BMKG-2025091401",
+        "tanggal": "2025-09-14",
+        "waktu_gmt": "17:28:30 UTC",
+        "magnitudo": 5.3,
+        "kedalaman_km": 30,
+        "koordinat": "3.78 LS 101.55 BT",
+        "wilayah": "95 km BaratDaya BENGKULU"
+      },
+      {
+        "id_gempa": "BMKG-2025091301",
+        "tanggal": "2025-09-13",
+        "waktu_gmt": "23:10:45 UTC",
+        "magnitudo": 6.0,
+        "kedalaman_km": 10,
+        "koordinat": "2.88 LS 140.70 BT",
+        "wilayah": "Darat, 55 km BaratLaut JAYAPURA"
+      },
+      {
+        "id_gempa": "BMKG-2025091302",
+        "tanggal": "2025-09-13",
+        "waktu_gmt": "10:19:22 UTC",
+        "magnitudo": 5.4,
+        "kedalaman_km": 132,
+        "koordinat": "6.89 LS 107.08 BT",
+        "wilayah": "27 km BaratDaya KAB-CIANJUR-JABAR"
+      },
+      {
+        "id_gempa": "BMKG-2025091201",
+        "tanggal": "2025-09-12",
+        "waktu_gmt": "02:05:50 UTC",
+        "magnitudo": 5.7,
+        "kedalaman_km": 40,
+        "koordinat": "9.69 LS 119.01 BT",
+        "wilayah": "80 km Tenggara SUMBA BARAT DAYA-NTT"
+      },
+      {
+        "id_gempa": "BMKG-2025091101",
+        "tanggal": "2025-09-11",
+        "waktu_gmt": "18:00:12 UTC",
+        "magnitudo": 5.0,
+        "kedalaman_km": 18,
+        "koordinat": "3.05 LU 125.55 BT",
+        "wilayah": "45 km BaratLaut KEP-SANGIHE-SULUT"
+      },
+      {
+        "id_gempa": "BMKG-2025091001",
+        "tanggal": "2025-09-10",
+        "waktu_gmt": "09:15:07 UTC",
+        "magnitudo": 6.2,
+        "kedalaman_km": 10,
+        "koordinat": "0.14 LS 98.55 BT",
+        "wilayah": "Kepulauan Mentawai, 105 km Barat PADANG"
+      },
+      {
+        "id_gempa": "BMKG-2025090901",
+        "tanggal": "2025-09-09",
+        "waktu_gmt": "12:30:40 UTC",
+        "magnitudo": 5.6,
+        "kedalaman_km": 50,
+        "koordinat": "7.40 LS 131.29 BT",
+        "wilayah": "201 km BaratLaut KEP-TANIMBAR-MALUKU"
+      },
+      {
+        "id_gempa": "BMKG-2025090801",
+        "tanggal": "2025-09-08",
+        "waktu_gmt": "04:44:21 UTC",
+        "magnitudo": 5.3,
+        "kedalaman_km": 79,
+        "koordinat": "8.25 LS 112.50 BT",
+        "wilayah": "84 km Tenggara KAB-MALANG-JATIM"
+      },
+      {
+        "id_gempa": "BMKG-2025090701",
+        "tanggal": "2025-09-07",
+        "waktu_gmt": "21:09:55 UTC",
+        "magnitudo": 5.1,
+        "kedalaman_km": 10,
+        "koordinat": "5.65 LU 94.01 BT",
+        "wilayah": "150 km BaratLaut KOTA-SABANG-ACEH"
+      },
+      {
+        "id_gempa": "BMKG-2025090601",
+        "tanggal": "2025-09-06",
+        "waktu_gmt": "14:11:02 UTC",
+        "magnitudo": 6.4,
+        "kedalaman_km": 11,
+        "koordinat": "0.79 LS 120.34 BT",
+        "wilayah": "38 km Tenggara KAB-SIGI-SULTENG"
+      },
+      {
+        "id_gempa": "BMKG-2025090501",
+        "tanggal": "2025-09-05",
+        "waktu_gmt": "07:50:30 UTC",
+        "magnitudo": 5.2,
+        "kedalaman_km": 145,
+        "koordinat": "6.60 LS 129.74 BT",
+        "wilayah": "245 km TimurLaut KAB-MALUKU BARAT DAYA"
+      },
+      {
+        "id_gempa": "BMKG-2025090401",
+        "tanggal": "2025-09-04",
+        "waktu_gmt": "00:05:15 UTC",
+        "magnitudo": 5.9,
+        "kedalaman_km": 20,
+        "koordinat": "8.84 LS 116.06 BT",
+        "wilayah": "Darat, 23 km BaratLaut LOMBOK UTARA-NTB"
+      },
+      {
+        "id_gempa": "BMKG-2025090301",
+        "tanggal": "2025-09-03",
+        "waktu_gmt": "16:22:18 UTC",
+        "magnitudo": 5.5,
+        "kedalaman_km": 102,
+        "koordinat": "0.45 LU 123.80 BT",
+        "wilayah": "65 km BaratDaya BOLAANG UKI-SULUT"
+      },
+      {
+        "id_gempa": "BMKG-2025090201",
+        "tanggal": "2025-09-02",
+        "waktu_gmt": "20:33:00 UTC",
+        "magnitudo": 5.4,
+        "kedalaman_km": 33,
+        "koordinat": "4.11 LS 123.01 BT",
+        "wilayah": "89 km Tenggara KABAENA-BOMBANA-SULTRA"
+      },
+      {
+        "id_gempa": "BMKG-2025090101",
+        "tanggal": "2025-09-01",
+        "waktu_gmt": "03:10:59 UTC",
+        "magnitudo": 6.0,
+        "kedalaman_km": 10,
+        "koordinat": "2.08 LS 100.45 BT",
+        "wilayah": "Kepulauan Mentawai, 112 km Barat PADANG"
+      },
+      {
+        "id_gempa": "BMKG-2025083101",
+        "tanggal": "2025-08-31",
+        "waktu_gmt": "11:49:25 UTC",
+        "magnitudo": 5.2,
+        "kedalaman_km": 95,
+        "koordinat": "7.61 LS 107.82 BT",
+        "wilayah": "75 km BaratDaya KAB-PANGANDARAN-JABAR"
+      },
+      {
+        "id_gempa": "BMKG-2025083001",
+        "tanggal": "2025-08-30",
+        "waktu_gmt": "19:01:01 UTC",
+        "magnitudo": 5.8,
+        "kedalaman_km": 28,
+        "koordinat": "1.45 LS 120.01 BT",
+        "wilayah": "50 km BaratLaut PALU-SULTENG"
+      }
+    ]
+  },
+  "database_bnpb": {
+    "sumber": "Badan Nasional Penanggulangan Bencana (BNPB) - https://dibi.bnpb.go.id/",
+    "deskripsi": "Data kejadian bencana yang telah diverifikasi dan dicatat oleh BNPB.",
+    "data_kejadian": [
+      {
+        "id_kejadian": "BNPB-20250918-BJR",
+        "tanggal_kejadian": "2025-09-18",
+        "jenis_bencana": "Banjir",
+        "provinsi": "DKI Jakarta",
+        "kabupaten_kota": "Kota Jakarta Timur",
+        "kecamatan": "Jatinegara",
+        "korban_terdampak": "350 KK",
+        "korban_meninggal": 0,
+        "korban_luka": 5,
+        "rumah_rusak": 120,
+        "fasum_rusak": 3
+      },
+      {
+        "id_kejadian": "BNPB-20250917-LSR",
+        "tanggal_kejadian": "2025-09-17",
+        "jenis_bencana": "Tanah Longsor",
+        "provinsi": "Jawa Barat",
+        "kabupaten_kota": "Kabupaten Bogor",
+        "kecamatan": "Cisarua",
+        "korban_terdampak": "45 KK",
+        "korban_meninggal": 2,
+        "korban_luka": 8,
+        "rumah_rusak": 15,
+        "fasum_rusak": 1
+      },
+      {
+        "id_kejadian": "BNPB-20250916-ABK",
+        "tanggal_kejadian": "2025-09-16",
+        "jenis_bencana": "Angin Puting Beliung",
+        "provinsi": "Jawa Tengah",
+        "kabupaten_kota": "Kabupaten Sleman",
+        "kecamatan": "Godean",
+        "korban_terdampak": "210 KK",
+        "korban_meninggal": 0,
+        "korban_luka": 12,
+        "rumah_rusak": 85,
+        "fasum_rusak": 2
+      },
+      {
+        "id_kejadian": "BNPB-20250915-KBT",
+        "tanggal_kejadian": "2025-09-15",
+        "jenis_bencana": "Kebakaran Hutan dan Lahan",
+        "provinsi": "Riau",
+        "kabupaten_kota": "Kabupaten Pelalawan",
+        "kecamatan": "Pangkalan Kerinci",
+        "luas_terbakar_ha": 50,
+        "korban_terdampak": "N/A",
+        "korban_meninggal": 0,
+        "korban_luka": 3,
+        "rumah_rusak": 0
+      },
+      {
+        "id_kejadian": "BNPB-20250914-BJR",
+        "tanggal_kejadian": "2025-09-14",
+        "jenis_bencana": "Banjir Bandang",
+        "provinsi": "Sulawesi Selatan",
+        "kabupaten_kota": "Kabupaten Luwu Utara",
+        "kecamatan": "Masamba",
+        "korban_terdampak": "1200 KK",
+        "korban_meninggal": 15,
+        "korban_luka": 40,
+        "rumah_rusak": 550,
+        "fasum_rusak": 25
+      },
+      {
+        "id_kejadian": "BNPB-20250913-GMP",
+        "tanggal_kejadian": "2025-09-13",
+        "jenis_bencana": "Gempabumi",
+        "provinsi": "Papua",
+        "kabupaten_kota": "Kota Jayapura",
+        "kecamatan": "Abepura",
+        "korban_terdampak": "800 KK",
+        "korban_meninggal": 4,
+        "korban_luka": 150,
+        "rumah_rusak": 300,
+        "fasum_rusak": 10
+      },
+      {
+        "id_kejadian": "BNPB-20250912-KKR",
+        "tanggal_kejadian": "2025-09-12",
+        "jenis_bencana": "Kekeringan",
+        "provinsi": "Nusa Tenggara Timur",
+        "kabupaten_kota": "Kabupaten Sumba Timur",
+        "kecamatan": "Haharu",
+        "korban_terdampak": "5000 Jiwa",
+        "korban_meninggal": 0,
+        "korban_luka": 0,
+        "rumah_rusak": 0,
+        "lahan_pertanian_gagal_panen_ha": 200
+      },
+      {
+        "id_kejadian": "BNPB-20250911-BJR",
+        "tanggal_kejadian": "2025-09-11",
+        "jenis_bencana": "Banjir Rob",
+        "provinsi": "Jawa Tengah",
+        "kabupaten_kota": "Kota Semarang",
+        "kecamatan": "Semarang Utara",
+        "korban_terdampak": "2500 KK",
+        "korban_meninggal": 0,
+        "korban_luka": 0,
+        "rumah_rusak": 150,
+        "fasum_rusak": 5
+      },
+      {
+        "id_kejadian": "BNPB-20250910-LSR",
+        "tanggal_kejadian": "2025-09-10",
+        "jenis_bencana": "Tanah Longsor",
+        "provinsi": "Sumatera Barat",
+        "kabupaten_kota": "Kabupaten Agam",
+        "kecamatan": "Matur",
+        "korban_terdampak": "25 KK",
+        "korban_meninggal": 1,
+        "korban_luka": 4,
+        "rumah_rusak": 8,
+        "fasum_rusak": 1
+      },
+      {
+        "id_kejadian": "BNPB-20250909-ABR",
+        "tanggal_kejadian": "2025-09-09",
+        "jenis_bencana": "Abrasi",
+        "provinsi": "Bali",
+        "kabupaten_kota": "Kabupaten Karangasem",
+        "kecamatan": "Kubu",
+        "korban_terdampak": "50 KK",
+        "korban_meninggal": 0,
+        "korban_luka": 0,
+        "rumah_rusak": 20,
+        "fasum_rusak": 0
+      },
+      {
+        "id_kejadian": "BNPB-20250908-GLB",
+        "tanggal_kejadian": "2025-09-08",
+        "jenis_bencana": "Gelombang Pasang",
+        "provinsi": "DI Yogyakarta",
+        "kabupaten_kota": "Kabupaten Gunung Kidul",
+        "kecamatan": "Tepus",
+        "korban_terdampak": "150 KK",
+        "korban_meninggal": 0,
+        "korban_luka": 2,
+        "rumah_rusak": 35,
+        "perahu_rusak": 50
+      },
+      {
+        "id_kejadian": "BNPB-20250907-KBT",
+        "tanggal_kejadian": "2025-09-07",
+        "jenis_bencana": "Kebakaran Hutan dan Lahan",
+        "provinsi": "Kalimantan Barat",
+        "kabupaten_kota": "Kabupaten Ketapang",
+        "kecamatan": "Nanga Tayap",
+        "luas_terbakar_ha": 120,
+        "korban_terdampak": "N/A",
+        "korban_meninggal": 0,
+        "korban_luka": 1,
+        "rumah_rusak": 0
+      },
+      {
+        "id_kejadian": "BNPB-20250906-GMP",
+        "tanggal_kejadian": "2025-09-06",
+        "jenis_bencana": "Gempabumi",
+        "provinsi": "Sulawesi Tengah",
+        "kabupaten_kota": "Kabupaten Sigi",
+        "kecamatan": "Dolo",
+        "korban_terdampak": "1500 KK",
+        "korban_meninggal": 8,
+        "korban_luka": 250,
+        "rumah_rusak": 600,
+        "fasum_rusak": 30
+      },
+      {
+        "id_kejadian": "BNPB-20250905-BJR",
+        "tanggal_kejadian": "2025-09-05",
+        "jenis_bencana": "Banjir",
+        "provinsi": "Banten",
+        "kabupaten_kota": "Kabupaten Lebak",
+        "kecamatan": "Rangkasbitung",
+        "korban_terdampak": "400 KK",
+        "korban_meninggal": 1,
+        "korban_luka": 10,
+        "rumah_rusak": 150,
+        "fasum_rusak": 4
+      },
+      {
+        "id_kejadian": "BNPB-20250904-LSR",
+        "tanggal_kejadian": "2025-09-04",
+        "jenis_bencana": "Tanah Longsor",
+        "provinsi": "Jawa Timur",
+        "kabupaten_kota": "Kabupaten Ponorogo",
+        "kecamatan": "Ngebel",
+        "korban_terdampak": "15 KK",
+        "korban_meninggal": 0,
+        "korban_luka": 3,
+        "rumah_rusak": 5,
+        "fasum_rusak": 0
+      },
+      {
+        "id_kejadian": "BNPB-20250903-ABK",
+        "tanggal_kejadian": "2025-09-03",
+        "jenis_bencana": "Angin Puting Beliung",
+        "provinsi": "Sulawesi Utara",
+        "kabupaten_kota": "Kabupaten Minahasa",
+        "kecamatan": "Tompaso",
+        "korban_terdampak": "120 KK",
+        "korban_meninggal": 0,
+        "korban_luka": 7,
+        "rumah_rusak": 60,
+        "fasum_rusak": 1
+      },
+      {
+        "id_kejadian": "BNPB-20250902-KBT",
+        "tanggal_kejadian": "2025-09-02",
+        "jenis_bencana": "Kebakaran Gedung dan Pemukiman",
+        "provinsi": "DKI Jakarta",
+        "kabupaten_kota": "Kota Jakarta Barat",
+        "kecamatan": "Tambora",
+        "korban_terdampak": "80 KK",
+        "korban_meninggal": 1,
+        "korban_luka": 9,
+        "rumah_rusak": 50,
+        "fasum_rusak": 0
+      },
+      {
+        "id_kejadian": "BNPB-20250901-BJR",
+        "tanggal_kejadian": "2025-09-01",
+        "jenis_bencana": "Banjir",
+        "provinsi": "Kalimantan Selatan",
+        "kabupaten_kota": "Kabupaten Banjar",
+        "kecamatan": "Martapura",
+        "korban_terdampak": "1100 KK",
+        "korban_meninggal": 3,
+        "korban_luka": 22,
+        "rumah_rusak": 450,
+        "fasum_rusak": 12
+      },
+      {
+        "id_kejadian": "BNPB-20250831-GME",
+        "tanggal_kejadian": "2025-08-31",
+        "jenis_bencana": "Erupsi Gunung Api",
+        "provinsi": "Jawa Tengah",
+        "kabupaten_kota": "Kabupaten Magelang",
+        "kecamatan": "Dukun",
+        "gunung_api": "Merapi",
+        "korban_terdampak": "2500 Jiwa (mengungsi)",
+        "korban_meninggal": 0,
+        "korban_luka": 0,
+        "rumah_rusak": 0
+      },
+      {
+        "id_kejadian": "BNPB-20250830-LSR",
+        "tanggal_kejadian": "2025-08-30",
+        "jenis_bencana": "Tanah Longsor",
+        "provinsi": "Nusa Tenggara Barat",
+        "kabupaten_kota": "Kabupaten Lombok Utara",
+        "kecamatan": "Bayan",
+        "korban_terdampak": "35 KK",
+        "korban_meninggal": 3,
+        "korban_luka": 6,
+        "rumah_rusak": 12,
+        "fasum_rusak": 2
+      },
+      {
+        "id_kejadian": "BNPB-20250829-KBT",
+        "tanggal_kejadian": "2025-08-29",
+        "jenis_bencana": "Kebakaran Hutan dan Lahan",
+        "provinsi": "Sumatera Selatan",
+        "kabupaten_kota": "Kabupaten Ogan Komering Ilir",
+        "kecamatan": "Tulung Selapan",
+        "luas_terbakar_ha": 80,
+        "korban_terdampak": "N/A",
+        "korban_meninggal": 0,
+        "korban_luka": 0,
+        "rumah_rusak": 0
+      },
+      {
+        "id_kejadian": "BNPB-20250828-BJR",
+        "tanggal_kejadian": "2025-08-28",
+        "jenis_bencana": "Banjir",
+        "provinsi": "Aceh",
+        "kabupaten_kota": "Kabupaten Aceh Utara",
+        "kecamatan": "Lhoksukon",
+        "korban_terdampak": "950 KK",
+        "korban_meninggal": 2,
+        "korban_luka": 18,
+        "rumah_rusak": 350,
+        "fasum_rusak": 8
+      },
+      {
+        "id_kejadian": "BNPB-20250827-ABK",
+        "tanggal_kejadian": "2025-08-27",
+        "jenis_bencana": "Angin Puting Beliung",
+        "provinsi": "Jawa Timur",
+        "kabupaten_kota": "Kabupaten Sidoarjo",
+        "kecamatan": "Waru",
+        "korban_terdampak": "300 KK",
+        "korban_meninggal": 0,
+        "korban_luka": 25,
+        "rumah_rusak": 180,
+        "fasum_rusak": 5
+      },
+      {
+        "id_kejadian": "BNPB-20250826-KKR",
+        "tanggal_kejadian": "2025-08-26",
+        "jenis_bencana": "Kekeringan",
+        "provinsi": "Jawa Barat",
+        "kabupaten_kota": "Kabupaten Indramayu",
+        "kecamatan": "Kandanghaur",
+        "korban_terdampak": "8000 Jiwa",
+        "korban_meninggal": 0,
+        "korban_luka": 0,
+        "rumah_rusak": 0,
+        "lahan_pertanian_gagal_panen_ha": 500
+      },
+      {
+        "id_kejadian": "BNPB-20250825-LSR",
+        "tanggal_kejadian": "2025-08-25",
+        "jenis_bencana": "Tanah Longsor",
+        "provinsi": "Sulawesi Barat",
+        "kabupaten_kota": "Kabupaten Mamuju",
+        "kecamatan": "Tapalang",
+        "korban_terdampak": "60 KK",
+        "korban_meninggal": 5,
+        "korban_luka": 11,
+        "rumah_rusak": 25,
+        "fasum_rusak": 3
+      }
+    ]
+  },
+  "laporan_langsung_masyarakat": {
+    "sumber": "Aplikasi 'LaporBencana' - Simulasi Data untuk Tugas Kuliah Literasi 3 Prodi S1 Informatika UNS",
+    "deskripsi": "Data laporan kejadian bencana yang dikirimkan oleh masyarakat melalui aplikasi mobile.",
+    "data_laporan": [
+      {
+        "id_laporan": "LPM-001",
+        "nama_pelapor": "Ahmad Subarjo",
+        "no_telepon": "081234567890",
+        "waktu_laporan": "2025-09-18 15:20:10 WIB",
+        "jenis_bencana": "Pohon Tumbang",
+        "lokasi": "Jl. Slamet Riyadi No. 273, Surakarta, Jawa Tengah",
+        "deskripsi": "Pohon beringin besar tumbang menutup total badan jalan, lalu lintas macet dari dua arah. Ada kabel listrik yang putus.",
+        "status_verifikasi": "Terverifikasi oleh Tim Reaksi Cepat"
+      },
+      {
+        "id_laporan": "LPM-002",
+        "nama_pelapor": "Siti Nurhaliza",
+        "no_telepon": "081345678901",
+        "waktu_laporan": "2025-09-18 08:05:30 WIB",
+        "jenis_bencana": "Banjir",
+        "lokasi": "Perumahan Griya Indah Permai Blok C, Dayeuhkolot, Bandung, Jawa Barat",
+        "deskripsi": "Air luapan sungai Citarum sudah masuk ke rumah setinggi 50 cm. Butuh perahu karet untuk evakuasi lansia dan anak-anak.",
+        "status_verifikasi": "Terverifikasi via telepon"
+      },
+      {
+        "id_laporan": "LPM-003",
+        "nama_pelapor": "I Gede Wirawan",
+        "no_telepon": "081567890123",
+        "waktu_laporan": "2025-09-17 10:00:00 WITA",
+        "jenis_bencana": "Tanah Longsor",
+        "lokasi": "Desa Munduk, Kecamatan Banjar, Buleleng, Bali",
+        "deskripsi": "Longsor kecil menutup sebagian jalan menuju air terjun. Kendaraan roda empat tidak bisa lewat. Ada retakan di tebing atas.",
+        "status_verifikasi": "Laporan Awal"
+      },
+      {
+        "id_laporan": "LPM-004",
+        "nama_pelapor": "Dewi Anggraini",
+        "no_telepon": "081789012345",
+        "waktu_laporan": "2025-09-17 21:30:45 WIB",
+        "jenis_bencana": "Kebakaran Pemukiman",
+        "lokasi": "Jl. Tambora IV, RT 05/RW 08, Jakarta Barat",
+        "deskripsi": "Kebakaran diduga dari korsleting listrik di salah satu rumah padat penduduk. Api cepat membesar. Warga panik.",
+        "status_verifikasi": "Terverifikasi oleh Damkar"
+      },
+      {
+        "id_laporan": "LPM-005",
+        "nama_pelapor": "Bambang Pamungkas",
+        "no_telepon": "081901234567",
+        "waktu_laporan": "2025-09-16 14:15:00 WIB",
+        "jenis_bencana": "Angin Kencang",
+        "lokasi": "Alun-alun Kidul, Yogyakarta",
+        "deskripsi": "Angin sangat kencang merobohkan beberapa tenda PKL dan papan reklame. Warga diimbau menjauh dari pohon besar.",
+        "status_verifikasi": "Terverifikasi via telepon"
+      },
+      {
+        "id_laporan": "LPM-006",
+        "nama_pelapor": "Rahmat Hidayat",
+        "no_telepon": "082123456789",
+        "waktu_laporan": "2025-09-16 09:00:00 WITA",
+        "jenis_bencana": "Jembatan Rusak",
+        "lokasi": "Jembatan Gantung Desa Malino, Gowa, Sulawesi Selatan",
+        "deskripsi": "Pondasi jembatan tergerus arus sungai, jembatan bergoyang dan tidak aman untuk dilintasi. Ini akses satu-satunya warga.",
+        "status_verifikasi": "Laporan Awal"
+      },
+      {
+        "id_laporan": "LPM-007",
+        "nama_pelapor": "Muhammad Zulkifli",
+        "no_telepon": "085212345678",
+        "waktu_laporan": "2025-09-15 18:45:00 WIB",
+        "jenis_bencana": "Kecelakaan Lalu Lintas",
+        "lokasi": "Tol Cipali KM 102 arah Cirebon",
+        "deskripsi": "Kecelakaan beruntun melibatkan 3 mobil dan 1 truk. Ada korban terjepit. Lalu lintas macet total.",
+        "status_verifikasi": "Terverifikasi oleh PJR"
+      },
+      {
+        "id_laporan": "LPM-008",
+        "nama_pelapor": "Lina Marlina",
+        "no_telepon": "085323456789",
+        "waktu_laporan": "2025-09-15 11:20:00 WIB",
+        "jenis_bencana": "Banjir",
+        "lokasi": "Kawasan Industri Jababeka, Cikarang, Bekasi",
+        "deskripsi": "Air mulai menggenangi jalan utama kawasan industri, beberapa pabrik sudah kemasukan air. Aktivitas terganggu.",
+        "status_verifikasi": "Terverifikasi via telepon"
+      },
+      {
+        "id_laporan": "LPM-009",
+        "nama_pelapor": "Joko Susilo",
+        "no_telepon": "085612345678",
+        "waktu_laporan": "2025-09-14 06:10:00 WIT",
+        "jenis_bencana": "Orang Hilang di Laut",
+        "lokasi": "Perairan sekitar Pulau Raja Ampat, Papua Barat",
+        "deskripsi": "Satu perahu nelayan dengan 3 orang penumpang belum kembali sejak kemarin sore. Cuaca buruk.",
+        "status_verifikasi": "Terverifikasi oleh Basarnas"
+      },
+      {
+        "id_laporan": "LPM-010",
+        "nama_pelapor": "Fitri Carlina",
+        "no_telepon": "085723456789",
+        "waktu_laporan": "2025-09-14 13:00:00 WIB",
+        "jenis_bencana": "Tanah Retak",
+        "lokasi": "Dusun Cilengkrang, Desa Ciater, Subang, Jawa Barat",
+        "deskripsi": "Muncul retakan tanah di area perbukitan di atas pemukiman warga setelah hujan deras semalam. Warga khawatir longsor.",
+        "status_verifikasi": "Laporan Awal"
+      },
+      {
+        "id_laporan": "LPM-011",
+        "nama_pelapor": "Putu Sudarsana",
+        "no_telepon": "087712345678",
+        "waktu_laporan": "2025-09-13 16:50:00 WITA",
+        "jenis_bencana": "Banjir Rob",
+        "lokasi": "Pantai Sanur, Denpasar, Bali",
+        "deskripsi": "Air laut pasang tinggi dan melimpas ke area parkir dan warung-warung di sepanjang pantai. Beberapa perahu rusak.",
+        "status_verifikasi": "Terverifikasi oleh BPBD Bali"
+      },
+      {
+        "id_laporan": "LPM-012",
+        "nama_pelapor": "Hasanuddin",
+        "no_telepon": "087823456789",
+        "waktu_laporan": "2025-09-13 09:25:00 WITA",
+        "jenis_bencana": "Kebakaran Lahan",
+        "lokasi": "Lereng Gunung Bawakaraeng, Gowa, Sulawesi Selatan",
+        "deskripsi": "Terlihat titik api dan kepulan asap di lereng gunung, diduga ulah pemburu liar. Api berpotensi meluas ke area hutan pinus.",
+        "status_verifikasi": "Laporan Awal"
+      },
+      {
+        "id_laporan": "LPM-013",
+        "nama_pelapor": "Andi Lau",
+        "no_telepon": "089612345678",
+        "waktu_laporan": "2025-09-12 19:00:00 WIB",
+        "jenis_bencana": "Jalan Ambles",
+        "lokasi": "Jl. Raya Gubeng, Surabaya, Jawa Timur",
+        "deskripsi": "Sebagian ruas jalan ambles sedalam 2 meter, diduga karena proyek galian di sebelahnya. Lalu lintas dialihkan.",
+        "status_verifikasi": "Terverifikasi oleh Dinas PU"
+      },
+      {
+        "id_laporan": "LPM-014",
+        "nama_pelapor": "Sri Mulyani",
+        "no_telepon": "089723456789",
+        "waktu_laporan": "2025-09-12 12:45:00 WIB",
+        "jenis_bencana": "Kekeringan",
+        "lokasi": "Desa Wonoharjo, Kecamatan Rowokele, Kebumen, Jawa Tengah",
+        "deskripsi": "Warga kesulitan mendapatkan air bersih. Sumber mata air desa sudah mengering selama 2 bulan terakhir. Butuh pasokan air.",
+        "status_verifikasi": "Terverifikasi oleh BPBD Kebumen"
+      },
+      {
+        "id_laporan": "LPM-015",
+        "nama_pelapor": "Udin Sedunia",
+        "no_telepon": "089834567890",
+        "waktu_laporan": "2025-09-11 22:10:00 WIB",
+        "jenis_bencana": "Banjir",
+        "lokasi": "Kampung Pulo, Jatinegara, Jakarta Timur",
+        "deskripsi": "Kiriman air dari Bogor, ketinggian air sudah mencapai 1 meter. Warga butuh bantuan evakuasi dan logistik darurat.",
+        "status_verifikasi": "Terverifikasi oleh Tim Reaksi Cepat"
+      },
+      {
+        "id_laporan": "LPM-016",
+        "nama_pelapor": "David Beckham",
+        "no_telepon": "089945678901",
+        "waktu_laporan": "2025-09-11 11:00:00 WIB",
+        "jenis_bencana": "Serangan Hama",
+        "lokasi": "Area persawahan Kecamatan Ngawi, Kabupaten Ngawi, Jawa Timur",
+        "deskripsi": "Hama wereng menyerang puluhan hektar sawah yang siap panen. Petani terancam gagal panen.",
+        "status_verifikasi": "Terverifikasi oleh Dinas Pertanian"
+      },
+      {
+        "id_laporan": "LPM-017",
+        "nama_pelapor": "Ratna Sari",
+        "no_telepon": "081198765432",
+        "waktu_laporan": "2025-09-10 17:30:00 WITA",
+        "jenis_bencana": "Angin Puting Beliung",
+        "lokasi": "Kecamatan Tanete Riattang, Bone, Sulawesi Selatan",
+        "deskripsi": "Angin puting beliung merusak atap puluhan rumah dan menumbangkan pohon. Listrik padam.",
+        "status_verifikasi": "Terverifikasi via telepon"
+      },
+      {
+        "id_laporan": "LPM-018",
+        "nama_pelapor": "Eko Patrio",
+        "no_telepon": "081287654321",
+        "waktu_laporan": "2025-09-10 07:00:00 WIB",
+        "jenis_bencana": "Tanah Longsor",
+        "lokasi": "Jalan Lintas Sumatera, dekat Air Terjun Lembah Anai, Tanah Datar",
+        "deskripsi": "Material longsor dari tebing menutup total badan jalan. Banyak kendaraan terjebak dari kedua arah.",
+        "status_verifikasi": "Terverifikasi oleh PJR"
+      },
+      {
+        "id_laporan": "LPM-019",
+        "nama_pelapor": "Anies Baswedan",
+        "no_telepon": "081376543210",
+        "waktu_laporan": "2025-09-09 14:20:00 WIB",
+        "jenis_bencana": "Banjir",
+        "lokasi": "Jl. Kemang Raya, Jakarta Selatan",
+        "deskripsi": "Hujan deras menyebabkan genangan setinggi 60 cm. Banyak mobil mogok. Arus lalu lintas terganggu.",
+        "status_verifikasi": "Terverifikasi via telepon"
+      },
+      {
+        "id_laporan": "LPM-020",
+        "nama_pelapor": "Boru Simbolon",
+        "no_telepon": "081565432109",
+        "waktu_laporan": "2025-09-09 08:45:00 WIB",
+        "jenis_bencana": "Gas Beracun",
+        "lokasi": "Kawah Sinila, Dataran Tinggi Dieng, Banjarnegara",
+        "deskripsi": "Tercium bau gas belerang yang sangat menyengat di sekitar kawah. Beberapa pengunjung mengeluh pusing dan mual.",
+        "status_verifikasi": "Terverifikasi oleh PVMBG"
+      },
+      {
+        "id_laporan": "LPM-021",
+        "nama_pelapor": "Slamet Kopling",
+        "no_telepon": "081754321098",
+        "waktu_laporan": "2025-09-08 15:00:00 WIT",
+        "jenis_bencana": "Orang Hilang di Hutan",
+        "lokasi": "Taman Nasional Lorentz, Papua",
+        "deskripsi": "Seorang peneliti asing terpisah dari rombongannya saat melakukan pengamatan burung. Belum ada kontak selama 24 jam.",
+        "status_verifikasi": "Terverifikasi oleh Basarnas"
+      },
+      {
+        "id_laporan": "LPM-022",
+        "nama_pelapor": "Cak Lontong",
+        "no_telepon": "081943210987",
+        "waktu_laporan": "2025-09-08 10:10:10 WIB",
+        "jenis_bencana": "Kecelakaan Industri",
+        "lokasi": "Pabrik Gula Madukismo, Bantul, DI Yogyakarta",
+        "deskripsi": "Salah satu mesin penggilingan tebu meledak. Ada korban luka bakar dan aktivitas pabrik dihentikan sementara.",
+        "status_verifikasi": "Terverifikasi oleh Polsek Kasihan"
+      },
+      {
+        "id_laporan": "LPM-023",
+        "nama_pelapor": "Paijo",
+        "no_telepon": "082132109876",
+        "waktu_laporan": "2025-09-07 19:55:00 WIB",
+        "jenis_bencana": "Kebakaran Pasar",
+        "lokasi": "Pasar Legi, Surakarta, Jawa Tengah",
+        "deskripsi": "Api terlihat di blok pakaian lantai 2. Petugas pemadam kebakaran sedang berusaha memadamkan api.",
+        "status_verifikasi": "Terverifikasi oleh Damkar Surakarta"
+      },
+      {
+        "id_laporan": "LPM-024",
+        "nama_pelapor": "Susi Susanti",
+        "no_telepon": "082210987654",
+        "waktu_laporan": "2025-09-07 13:00:00 WIB",
+        "jenis_bencana": "Banjir",
+        "lokasi": "Perumahan Total Persada, Tangerang, Banten",
+        "deskripsi": "Tanggul jebol menyebabkan air dengan cepat merendam perumahan. Ketinggian air sudah lebih dari 1 meter.",
+        "status_verifikasi": "Terverifikasi oleh BPBD Tangerang"
+      },
+      {
+        "id_laporan": "LPM-025",
+        "nama_pelapor": "Tukul Arwana",
+        "no_telepon": "082398765432",
+        "waktu_laporan": "2025-09-06 23:00:00 WIB",
+        "jenis_bencana": "Tawuran Antar Warga",
+        "lokasi": "Jalan Manggarai Selatan, Jakarta Selatan",
+        "deskripsi": "Tawuran antar kelompok pemuda menggunakan batu dan senjata tajam. Situasi sangat mencekam. Butuh aparat keamanan.",
+        "status_verifikasi": "Terverifikasi oleh Polres Jaksel"
+      }
+    ]
+  },
+  "sensor_iot": {
+    "sumber": "Jaringan Sensor 'NusantaraSense' - Simulasi Data untuk Tugas Kuliah Literasi 3 Prodi S1 Informatika UNS",
+    "deskripsi": "Data real-time dari berbagai jenis sensor IoT yang tersebar di lokasi-lokasi rawan bencana.",
+    "data_sensor": [
+      {
+        "id_sensor": "AWLR-01-KTMP",
+        "jenis_sensor": "Automatic Water Level Recorder (AWLR)",
+        "lokasi": "Bendung Katulampa, Bogor, Jawa Barat",
+        "waktu_pencatatan": "2025-09-18 20:00:00 WIB",
+        "parameter": "ketinggian_air",
+        "nilai": 150,
+        "satuan": "cm",
+        "status": "Siaga 3"
+      },
+      {
+        "id_sensor": "AWLR-02-MGR",
+        "jenis_sensor": "Automatic Water Level Recorder (AWLR)",
+        "lokasi": "Pintu Air Manggarai, Jakarta",
+        "waktu_pencatatan": "2025-09-18 20:00:00 WIB",
+        "parameter": "ketinggian_air",
+        "nilai": 780,
+        "satuan": "cm",
+        "status": "Siaga 3"
+      },
+      {
+        "id_sensor": "SEIS-01-MRPI",
+        "jenis_sensor": "Seismograf",
+        "lokasi": "Pos Pengamatan Gunung Merapi, Kaliurang",
+        "waktu_pencatatan": "2025-09-18 19:58:30 WIB",
+        "parameter": "amplitudo_tremor",
+        "nilai": 12,
+        "satuan": "mm",
+        "status": "Waspada"
+      },
+      {
+        "id_sensor": "AWLR-03-DYHK",
+        "jenis_sensor": "Automatic Water Level Recorder (AWLR)",
+        "lokasi": "Jembatan Dayeuhkolot, Bandung, Jawa Barat",
+        "waktu_pencatatan": "2025-09-18 20:00:00 WIB",
+        "parameter": "ketinggian_air",
+        "nilai": 550,
+        "satuan": "cm",
+        "status": "Siaga 2"
+      },
+      {
+        "id_sensor": "AWS-01-SMG",
+        "jenis_sensor": "Automatic Weather Station (AWS)",
+        "lokasi": "Stasiun Klimatologi Semarang, Jawa Tengah",
+        "waktu_pencatatan": "2025-09-18 20:00:00 WIB",
+        "parameter": "curah_hujan",
+        "nilai": 85,
+        "satuan": "mm/hari",
+        "status": "Hujan Lebat"
+      },
+      {
+        "id_sensor": "GPS-01-LBN",
+        "jenis_sensor": "GPS Geodetik",
+        "lokasi": "Sesar Lembang, Jawa Barat",
+        "waktu_pencatatan": "2025-09-18 18:00:00 WIB",
+        "parameter": "pergeseran_tanah",
+        "nilai": 2.5,
+        "satuan": "mm/tahun",
+        "status": "Aktif Normal"
+      },
+      {
+        "id_sensor": "SEIS-02-AGNG",
+        "jenis_sensor": "Seismograf",
+        "lokasi": "Pos Pengamatan Gunung Agung, Bali",
+        "waktu_pencatatan": "2025-09-18 19:45:15 WITA",
+        "parameter": "gempa_vulkanik_dangkal",
+        "nilai": 5,
+        "satuan": "kejadian",
+        "status": "Waspada"
+      },
+      {
+        "id_sensor": "AWLR-01-KTMP",
+        "jenis_sensor": "Automatic Water Level Recorder (AWLR)",
+        "lokasi": "Bendung Katulampa, Bogor, Jawa Barat",
+        "waktu_pencatatan": "2025-09-18 20:15:00 WIB",
+        "parameter": "ketinggian_air",
+        "nilai": 210,
+        "satuan": "cm",
+        "status": "Siaga 2"
+      },
+      {
+        "id_sensor": "CCTV-01-TJN",
+        "jenis_sensor": "CCTV Pemantau Arus",
+        "lokasi": "Jalan Tol Jakarta-Cikampek KM 48",
+        "waktu_pencatatan": "2025-09-18 20:15:00 WIB",
+        "parameter": "kepadatan_lalu_lintas",
+        "nilai": 90,
+        "satuan": "%",
+        "status": "Padat Merayap"
+      },
+      {
+        "id_sensor": "ISPU-01-PLB",
+        "jenis_sensor": "Indeks Standar Pencemar Udara (ISPU)",
+        "lokasi": "Palembang, Sumatera Selatan",
+        "waktu_pencatatan": "2025-09-18 20:00:00 WIB",
+        "parameter": "PM2.5",
+        "nilai": 180,
+        "satuan": "µg/m³",
+        "status": "Tidak Sehat"
+      },
+      {
+        "id_sensor": "SEIS-03-KRT",
+        "jenis_sensor": "Seismograf",
+        "lokasi": "Pos Pengamatan Gunung Krakatau, Lampung",
+        "waktu_pencatatan": "2025-09-18 20:10:00 WIB",
+        "parameter": "energi_letusan",
+        "nilai": 1.2e+12,
+        "satuan": "Joule",
+        "status": "Siaga"
+      },
+      {
+        "id_sensor": "AWLR-04-JRG",
+        "jenis_sensor": "Automatic Water Level Recorder (AWLR)",
+        "lokasi": "Jembatan Jurug, Surakarta, Jawa Tengah",
+        "waktu_pencatatan": "2025-09-18 20:15:00 WIB",
+        "parameter": "ketinggian_air",
+        "nilai": 4,
+        "satuan": "meter",
+        "status": "Siaga Kuning"
+      },
+      {
+        "id_sensor": "AWS-02-MDN",
+        "jenis_sensor": "Automatic Weather Station (AWS)",
+        "lokasi": "Stasiun Meteorologi Kualanamu, Medan",
+        "waktu_pencatatan": "2025-09-18 20:15:00 WIB",
+        "parameter": "kecepatan_angin",
+        "nilai": 45,
+        "satuan": "km/jam",
+        "status": "Waspada Angin Kencang"
+      },
+      {
+        "id_sensor": "AWLR-02-MGR",
+        "jenis_sensor": "Automatic Water Level Recorder (AWLR)",
+        "lokasi": "Pintu Air Manggarai, Jakarta",
+        "waktu_pencatatan": "2025-09-18 20:15:00 WIB",
+        "parameter": "ketinggian_air",
+        "nilai": 820,
+        "satuan": "cm",
+        "status": "Siaga 2"
+      },
+      {
+        "id_sensor": "SEIS-01-MRPI",
+        "jenis_sensor": "Seismograf",
+        "lokasi": "Pos Pengamatan Gunung Merapi, Kaliurang",
+        "waktu_pencatatan": "2025-09-18 20:16:30 WIB",
+        "parameter": "gempa_guguran",
+        "nilai": 25,
+        "satuan": "kejadian",
+        "status": "Waspada"
+      },
+      {
+        "id_sensor": "GPS-02-PLU",
+        "jenis_sensor": "GPS Geodetik",
+        "lokasi": "Sesar Palu-Koro, Sulawesi Tengah",
+        "waktu_pencatatan": "2025-09-18 19:00:00 WITA",
+        "parameter": "pergeseran_tanah",
+        "nilai": 4.1,
+        "satuan": "cm/tahun",
+        "status": "Sangat Aktif"
+      },
+      {
+        "id_sensor": "AWLR-05-BKS",
+        "jenis_sensor": "Automatic Water Level Recorder (AWLR)",
+        "lokasi": "Pertemuan Kali Cikeas dan Cileungsi, Bekasi",
+        "waktu_pencatatan": "2025-09-18 20:30:00 WIB",
+        "parameter": "ketinggian_air",
+        "nilai": 600,
+        "satuan": "cm",
+        "status": "Siaga 2"
+      },
+      {
+        "id_sensor": "AWS-03-MKS",
+        "jenis_sensor": "Automatic Weather Station (AWS)",
+        "lokasi": "Stasiun Meteorologi Maritim Paotere, Makassar",
+        "waktu_pencatatan": "2025-09-18 20:30:00 WITA",
+        "parameter": "tinggi_gelombang",
+        "nilai": 3.5,
+        "satuan": "meter",
+        "status": "Berbahaya bagi Perahu Nelayan"
+      },
+      {
+        "id_sensor": "AWLR-01-KTMP",
+        "jenis_sensor": "Automatic Water Level Recorder (AWLR)",
+        "lokasi": "Bendung Katulampa, Bogor, Jawa Barat",
+        "waktu_pencatatan": "2025-09-18 20:30:00 WIB",
+        "parameter": "ketinggian_air",
+        "nilai": 250,
+        "satuan": "cm",
+        "status": "Siaga 1"
+      },
+      {
+        "id_sensor": "ISPU-02-PKB",
+        "jenis_sensor": "Indeks Standar Pencemar Udara (ISPU)",
+        "lokasi": "Pekanbaru, Riau",
+        "waktu_pencatatan": "2025-09-18 20:30:00 WIB",
+        "parameter": "PM2.5",
+        "nilai": 210,
+        "satuan": "µg/m³",
+        "status": "Sangat Tidak Sehat"
+      },
+      {
+        "id_sensor": "SEIS-04-SNB",
+        "jenis_sensor": "Seismograf",
+        "lokasi": "Pos Pengamatan Gunung Sinabung, Karo",
+        "waktu_pencatatan": "2025-09-18 20:25:00 WIB",
+        "parameter": "gempa_hybrid",
+        "nilai": 8,
+        "satuan": "kejadian",
+        "status": "Awas"
+      },
+      {
+        "id_sensor": "AWLR-03-DYHK",
+        "jenis_sensor": "Automatic Water Level Recorder (AWLR)",
+        "lokasi": "Jembatan Dayeuhkolot, Bandung, Jawa Barat",
+        "waktu_pencatatan": "2025-09-18 20:30:00 WIB",
+        "parameter": "ketinggian_air",
+        "nilai": 610,
+        "satuan": "cm",
+        "status": "Siaga 1"
+      },
+      {
+        "id_sensor": "CCTV-02-LMB",
+        "jenis_sensor": "CCTV Pemantau Longsor",
+        "lokasi": "Cikidang, Lembang, Jawa Barat",
+        "waktu_pencatatan": "2025-09-18 20:30:00 WIB",
+        "parameter": "pergerakan_tanah_visual",
+        "nilai": "Terdeteksi",
+        "satuan": "N/A",
+        "status": "Peringatan Dini Longsor"
+      },
+      {
+        "id_sensor": "AWS-04-JYP",
+        "jenis_sensor": "Automatic Weather Station (AWS)",
+        "lokasi": "Bandara Sentani, Jayapura, Papua",
+        "waktu_pencatatan": "2025-09-18 22:30:00 WIT",
+        "parameter": "curah_hujan",
+        "nilai": 120,
+        "satuan": "mm/hari",
+        "status": "Hujan Ekstrem"
+      },
+      {
+        "id_sensor": "AWLR-02-MGR",
+        "jenis_sensor": "Automatic Water Level Recorder (AWLR)",
+        "lokasi": "Pintu Air Manggarai, Jakarta",
+        "waktu_pencatatan": "2025-09-18 20:30:00 WIB",
+        "parameter": "ketinggian_air",
+        "nilai": 890,
+        "satuan": "cm",
+        "status": "Siaga 2"
+      }
+    ]
+  }
+}

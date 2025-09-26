@@ -1,0 +1,7 @@
+Saya memiliki sebuah file JSON bernama 'rosliana_V3925057.json'. File ini berisi data penanggulangan bencana dengan empat kunci utama: 'api_bmkg', 'database_bnpb', 'laporan_langsung_masyarakat', dan 'sensor_iot'. Masing-masing kunci berisi daftar (list of dictionaries) sebanyak 25 data.
+
+Tolong buatkan sebuah skrip menggunakan bahasa pemrograman Python dan library pandas untuk melakukan hal berikut:
+1.  Baca file 'rosliana_V3925057.json'.
+2.  Untuk setiap kunci utama dalam file JSON tersebut, ubah datanya menjadi pandas DataFrame.
+3.  Tampilkan setiap DataFrame tersebut sebagai tabel yang rapi di output konsol. Pastikan untuk memberikan judul yang jelas untuk setiap tabel (misalnya: 'Tabel Data API BMKG', 'Tabel Data Database BNPB', dst.).
+4.  Pastikan semua kolom dan baris dari setiap tabel ditampilkan dengan baik.
